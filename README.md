@@ -6,8 +6,8 @@ Introduccion al proyecto
 
 Texto del subtitulo
 
--Aqui va un punto
--Aqui va otro punto
+- Aqui va un punto
+- Aqui va otro punto
 
 ```css
 body{
@@ -32,4 +32,4 @@ Tablas
 | --------- | --------- | --------- |
 | Datos.    | Datos.    | Datos.    |
 ```
-- ✔️[Instalacion](instalacion.md)
+-✔️[Instalacion](instalacion.md)
