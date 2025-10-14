@@ -1,35 +1,10 @@
-# 🚹 Introducción
-
-Introduccion al proyecto
-
-## Subtitulo
-
-Texto del subtitulo
-
-- Aqui va un punto
-- Aqui va otro punto
-
-```css
-body{
-    background:#000000;
-}
-```
-
+# Introducción
+HTML es el lenguaje de marcado que estructura el contenido de una página web, definiendo títulos, párrafos, imágenes y enlaces.
+CSS se encarga de la apariencia, permitiendo aplicar estilos, colores, tipografías y diseños adaptativos que mejoran la estética y usabilidad.
+JavaScript añade interactividad y lógica, haciendo posible eventos dinámicos, validación de formularios y animaciones.
+Las APIs facilitan la comunicación entre aplicaciones, permitiendo que JavaScript obtenga y envíe datos a servicios externos como bases de datos, redes sociales o sistemas en la nube.
 ---
-Separacion
+# Descripción
+En este repositorio se lleva a cabo una practica para comprender mejor algunos conceptos de las APIs, HTML, JS y CSS; a partir de la creacion de una copia parcial de un servicio de streaming, en el que se mostraran peliculas e informacion de estas. Haciendo uso de bootstrap para el estilo de CSS, se creara una interfaz para interactuar con el usuario y mostrar informacion proveniente de [TVMaze](https://www.tvmaze.com/).
 
-```plaintext
-proyecto/
-|-src/
-| |--index.js
-```
-
----
-
-Tablas
-```plaintext
-| Columna 1 | Columna 2 | Columna 3 |
-| --------- | --------- | --------- |
-| Datos.    | Datos.    | Datos.    |
-```
--✔️[Instalacion](instalacion.md)
+- ➡️[Version 1](version1.md)
