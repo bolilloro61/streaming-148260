@@ -195,3 +195,5 @@ const openDetail=async(id)=>{
 
 init()
 ```
+- ⬅️[Version1](version1.md)
+- 🏠[Principal](README.md)
